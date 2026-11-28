@@ -23,7 +23,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import com.nootfond.remember.data.settings.UserSettings
 import com.nootfond.remember.feature.onboarding.OnboardingOverlay
 import com.nootfond.remember.feature.overview.OverviewScreen
 import com.nootfond.remember.feature.review.ReviewScreen
@@ -75,9 +74,12 @@ fun RememberApp() {
     val settingsRepository = application.settingsRepository
 
     val content by repository.content.collectAsState(initial = null)
-    val settings by settingsRepository.settings.collectAsState(initial = UserSettings())
+    val settingsState by application.settings.collectAsState()
 
     LaunchedEffect(repository) { repository.ensureBuiltInBank() }
+
+    // 设置还没读出来时启动屏还盖着，这一帧正常看不到；留个兜底，避免真到这一步时画出半截界面。
+    val settings = settingsState ?: return
 
     RememberTheme(settings = settings) {
         Box(Modifier.fillMaxSize()) {
