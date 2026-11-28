@@ -1,0 +1,13 @@
+# 仓库里的文本一律 LF。Windows 上 core.autocrlf=true 会把检出改成 CRLF，
+# 于是同一个文件在索引里是 LF、在工作区是 CRLF，编辑器里看是整文件改动。
+* text=auto eol=lf
+
+# cmd 解析批处理时对行尾敏感，这两个保持 CRLF。
+*.bat text eol=crlf
+
+*.jar binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.jks binary
+*.keystore binary
