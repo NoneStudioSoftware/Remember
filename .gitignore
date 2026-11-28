@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+.devlocal/
+.narrafork/
+*.iml
+.idea/
+.DS_Store
+captures/

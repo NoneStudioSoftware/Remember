@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  自适应图标的前景层：一本摊开的书。
+  左右两条外边保持竖直，只把上下两条水平线做成弧线，靠书脊一侧下沉，
+  所以两侧高、中间低；两页之间留 4dp 空隙当书脊，所有角倒圆。
+  约 47 × 28dp，落在 66dp 安全区内侧。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#1B1C20"
+        android:pathData="M33,41.6 C39,42.4 46,43.8 49.6,44.9 Q52,45.6 52,48 L52,66 Q52,68.6 49.6,68.1 C46,67 39,65.2 33,64.4 Q30.5,64 30.5,61.5 L30.5,44 Q30.5,41 33,41.6 Z" />
+    <path
+        android:fillColor="#1B1C20"
+        android:pathData="M75,41.6 C69,42.4 62,43.8 58.4,44.9 Q56,45.6 56,48 L56,66 Q56,68.6 58.4,68.1 C62,67 69,65.2 75,64.4 Q77.5,64 77.5,61.5 L77.5,44 Q77.5,41 75,41.6 Z" />
+</vector>

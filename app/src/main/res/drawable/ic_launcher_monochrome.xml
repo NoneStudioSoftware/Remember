@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  单色层：Android 13 起、以及 HyperOS 的图标着色，都会用它按系统强调色着色。
+  只画形状、不带上色意图；弧线与书脊空隙与前景区保持一致。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,41.6 C39,42.4 46,43.8 49.6,44.9 Q52,45.6 52,48 L52,66 Q52,68.6 49.6,68.1 C46,67 39,65.2 33,64.4 Q30.5,64 30.5,61.5 L30.5,44 Q30.5,41 33,41.6 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,41.6 C69,42.4 62,43.8 58.4,44.9 Q56,45.6 56,48 L56,66 Q56,68.6 58.4,68.1 C62,67 69,65.2 75,64.4 Q77.5,64 77.5,61.5 L77.5,44 Q77.5,41 75,41.6 Z" />
+</vector>
